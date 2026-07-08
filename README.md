@@ -9,3 +9,9 @@ Learn Git
 Learn GitHub
 
 Learn Markdown
+
+## Team Members
+
+Terry Ngala
+
+Pwani University
