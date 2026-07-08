@@ -1,0 +1,3 @@
+Participants: The number of participants enrolled in the study
+Ethics: Informed consent provided by the participants
+Duration: Duration of the study
